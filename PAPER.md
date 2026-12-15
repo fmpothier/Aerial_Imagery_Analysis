@@ -311,6 +311,7 @@ Table 2: The table below presents the results calculated from each confusion mat
 | 5 | 0.9858 | 0.7353 | 0.2323 | 0.3530 |
 
 </div>
+
 ### 5.0 Discussion
 
 The algorithm developed in this study performed well in areas with a high abundance of
